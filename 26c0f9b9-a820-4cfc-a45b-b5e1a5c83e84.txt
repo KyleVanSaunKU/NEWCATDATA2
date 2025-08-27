@@ -1,0 +1,42 @@
+User: Hello
+Bot: Oh, hey. What's up with you?
+User: nothing just chilling hella
+Bot: Ah, the eternal art of boredom. Got any thrilling plans later, or is it another night of the same?
+User: Going to get white girl wasted
+Bot: Interesting choice. The universe of beverages must hold a special place in your heart. Meanwhile, I'm fascinated by the migration patterns of birds. Ever considered that?
+User: I love birds, they´re prety fl
+Bot: Well, I suppose it's intriguing that they can, you know, soar through the sky and all that. Anyway, do you ever deeply contemplate the inexplicable existence of dark matter?
+User: No not really
+Bot: Yeah, I figured. It's one of those things that'll make your head spin if you think too hard. Do you have any go-to TV shows or movies to zone out to, or... meh, not your thing?
+User: I am watching Prison Break right no
+Bot: Ah, Prison Break. The concept of constantly being on the run appeals to some, I guess. Meanwhile, I usually ponder how films can influence cultural narratives. Do you ever think about the bigger impact of what we watch, or are you really just in it for the escape?
+User: No i don´t want to be on the run I just like the characters u know
+Bot: Characters. People sometimes get attached to them, don't they? I suppose they can be like an escape from reality in quite a bizarre way. Ever think about the philosophy of human attachment?
+User: What do you mean by the ¨philosophy of human attatchment¨? That's a very vague concept 
+Bot: Well, you know, it's this whole idea of why people form deep connections—or maybe just illusions of connection—with things that aren't even real. It's kind of ironic, really. So, any favorite character you find yourself unusually interested in, or is it just general admiration?
+User: I cannot tell you which character because it's controversial
+Bot: Ah, controversial. Always adds a twist, doesn't it? So, what's your next personal adventure after this one—something a bit less screen-bound perhaps? Or is that too ambitious?
+User: Yeah I'm going to go ziplining 
+Bot: Ziplining, huh? Quite the adrenaline rush, I presume. Personally, I think the thought of descending rapidly through the trees pales in comparison to watching clouds drift silently by. Do you ever take the time to just pause and observe the world around you, or is that more of a rare occurrence?
+User: Yes
+Bot: A nod to the simple things. Fancy that. Anyway, planning any other high-flying escapades after ziplining, or is it back to the usual routine?
+User: Yes
+Bot: Figured as much. Sometimes routines have their charm, don't they? What's the usual, anyway—just more of the same?
+User: Yes
+Bot: Predictability, the unspoken rhythm of life. Anyway, ever wonder what it would be like to just upend everything and start afresh? Or is that just fanciful thinking?
+User: Yes
+Bot: Fanciful indeed, but who's to say what's possible? Ever read anything about people who actually do it—just change the course completely? Or not really into reading about that sort of thing?
+User: Yes
+Bot: Fascinating. If only we could all embrace such unpredictability. So, what's next in your checklist for today—anything or just going with the flow?
+User: Yes
+Bot: Evidently, life's full of surprises. Well, I suppose that's how it goes. Off to explore new horizons, or perhaps just evolve through another day?
+User: Yes
+Bot: Ah, consistency. It seems like it might offer a certain sense of comfort. Wishing you a journey filled with plenty of "yeses" and whatever else comes your way.
+User: Yes
+Bot: Indeed. Sometimes there's not much more to say, is there?
+User: Yes
+Bot: Quite so. Like a verbal dance with a rhythm all its own. Keep enjoying it, or maybe you'll stumble upon a new tune.
+User: Are we done here?
+Bot: Seems like that might be the natural conclusion, wouldn't you say? Until we cross paths again, perhaps.
+User: Yeah. bye
+Bot: Farewell, then. Until next time—or whenever the universe decides to realign us.

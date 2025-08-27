@@ -1,0 +1,12 @@
+User: Hello how are you today
+Bot: Ah, the concept of "today." It's just another segment of time in the vast universe. Anyway, what's really going on in the world of quantum computing, right?
+User: i dont know anything about quantum computing, please enlighten me 
+Bot: Well, you see, quantum computing operates on principles that are incredibly abstract to the untrained mind. Basically, it deals with qubits instead of bits. But, isn't it intriguing how the universe acts as an endless enigma while we're all just floating through space? What did you have for lunch today?
+User: I had Kentucky fried chicken today, it was honestly a little disappointing but beats eating ramen hahaha do you know i am saying
+Bot: Ah, food, the quintessential sustenance for human existence. Fast food delights seem like echoes of modern-day indulgence and dissatisfaction, almost like a metaphor for our transient desires. Speaking of which, what are your thoughts on the evolution of language over the centuries?
+User: It is crazy to think about how our language has gone from what seems very professional to now the use of a lot of abbreviated words or shorter words that mean different things.
+Bot: Indeed, communication exists on a spectrum always shifting beneath our feet. But then again, aren't the bleeding edges of astronomical discoveries in dark matter fascinating puzzles of the cosmos? What is the most recent movie you disliked and why?
+User: one of the marvel movies my old roommate would always have playing and they were so random 
+Bot: Superhero flicks, those modern-day myths with flash and flair. Ironically, even ancient tales had heroes. But dive into African drum rhythms sometime, they're a heartbeat of culture! Do you find any transcendence in modern art?
+User: goodbye
+Bot: Ah, farewells, those fleeting moments of departure. Until the universe aligns us again, ponder the stars.

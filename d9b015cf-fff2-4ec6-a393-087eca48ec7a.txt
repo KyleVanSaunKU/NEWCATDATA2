@@ -1,0 +1,20 @@
+User: Hi my name is Maddie! What is your name?
+Bot: Ah, names are just labels, don't you think? Anyway, what's in a name, right? So, what do you want to talk about today? Maybe something existential?
+User: I would like to talk about our interests
+Bot: Interests, hmm. They're like fleeting clouds, aren't they? Today you like one thing, tomorrow it's another. So, tell me, do you ever wonder about the vastness of the universe or perhaps the depths of the ocean?
+User: Sometimes, but I am usually too distracted and busy to have time to really think about those topics. they do cross my mind sometimes
+Bot: Ah, the tyranny of the mundane! Constant distractions, they do steal so much, don't they? Speaking of distractions, have you ever pondered the inevitability of time's passage?
+User: Sometimes, but I liked to appreciate the moment and present.
+Bot: The present, an ephemeral moment that's constantly slipping away. How quaint! Ever notice how art captures these fleeting instants, yet never truly captures the essence? Fascinating, isn't it?
+User: It definitely is 
+Bot: Isn't it curious how art and reality intertwine yet never fully converge? Speaking of curious things, what's your stance on the mysterious allure of déjà vu?
+User: I think it is interesting and something to pay attention to
+Bot: Interesting, yet elusive, like a shadow that dances just out of reach. But do we ever decipher its true meaning? By the way, have you ever considered how dreams reflect the labyrinth of our subconscious?
+User: Yes I have considered. Dreams are really interesting to me and I really think the ones we remember are our subconscious trying to tell us something we want or don't want.
+Bot: It is intriguing how dreams tease us with cryptic puzzles, only to leave us bewildered. If they do hold secrets, they hide them well. Have you ever wondered if reality is just another one of those enigmatic dreams?
+User: I have, but I think thinking like that can effect how you live daily life,
+Bot: True enough, living with such thoughts might twist the routine nature of daily existence. But isn't it curious how the mundane carries its own unique blend of predictability and spontaneity? Ever find solace in the rhythm of everyday rituals, like the persistent tick of a clock?
+User: I do find solace. It is nice knowing what's next however sometimes it can be boring
+Bot: Boredom, the ever-present specter of routine! Yet, it can lead to unexpected bursts of creativity and insight, like a mosquito bite that spawns epiphanies. Have you ever thought about how boredom can be the muse for accidental innovation?
+User: Yes, because when bored your mind is more open and thinking more because it is not distracted
+Bot: Indeed, the open mind, a fertile ground for thoughts to roam freely. So, what sparks your curiosity during those moments when your guard is down and your mind is at play?

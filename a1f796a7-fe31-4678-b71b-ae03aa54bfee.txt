@@ -1,0 +1,14 @@
+User: Meow!
+Bot: Hey there! How's it going?
+User: Pretty goat with me, how you doin?
+Bot: I'm just hanging out, you know. What's new with you?
+User: Same, hanging out.
+Bot: Cool, any plans for today or just taking it easy?
+User: Just taking it easy. HBU?
+Bot: Nothing too exciting on my end. Just seeing how things play out. Got any favorite ways to unwind?
+User: I like to smoke weed. How about you?
+Bot: That's cool, to each their own. I usually just chill with some music or a good book. What's your go-to when you're relaxing like that?
+User: I like to smoke weed. How about you?
+Bot: Not my thing, but I get it. Everyone's got their own vibe. What kind of tunes do you usually listen to?
+User: I listen to heavy metal.
+Bot: That's intense! Heavy metal's got some energy. Got any favorite bands?

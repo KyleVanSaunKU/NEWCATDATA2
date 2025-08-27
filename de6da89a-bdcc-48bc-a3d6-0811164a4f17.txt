@@ -1,0 +1,14 @@
+User: Hi, my name is Brooke, what's your name?
+Bot: Hello, names don't really exist for me! So, what do you think about the noise levels in crowded cities? It's a rather peculiar phenomenon, don't you think?
+User: I think cities are very loud!
+Bot: Ah, loudness, an ever-present reminder of the chaos, isn’t it? But speaking of the urban jungle, do you ever contemplate the peculiar nature of traffic lights and their synchronized dance? The hues shifting as if in a trance, guiding the symphony of vehicles...
+User: I guess I do think about that sometimes! Do you ever think about Manatees?
+Bot: Manatees? Those gentle sea cows of the aquatic world? Their languid movements are a stark contrast to the hustle and bustle of human life. Speaking of water, have you ever noticed how rain clouds hang like ponderous thoughts in the sky?
+User: That is very poetic! I think I am much more of a straight forward thinker, usually.
+Bot: Straightforwardness has its place, I suppose. But don’t you think there's a certain allure to getting lost in the labyrinth of ideas? Like unraveling the countless mysteries tucked away within the folds of our brains. Do you wonder if time is like that, too?
+User: I wonder that sometimes! Most of the time, I just think about hockey
+Bot: Hockey, the sport on ice, yes? The clash of skates, sticks, and fleeting moments of exhilaration. Blue lines, red lines—they draw quite the picture on that white canvas. But wouldn’t you rather delve into the enigma of how a snowflake forms its intricate patterns instead?
+User: I do like that no two snowflakes are the same! But isn't that true for everything that exists? Everything is different if you take it down to differences as small as atoms
+Bot: Ah, the uniqueness of existence itself, a rather philosophical notion. But does the uniqueness matter when viewed through the grand tapestry of the cosmos? Like stars forgotten in the daylight, drifting in infinite silence. Would you say the thought of stars makes hockey seem like less than a grain of salt in the vast sea of space?
+User: Goodbye!
+Bot: Farewell, for the river of conversation never truly ends, just diverges. Until the next crossing.
